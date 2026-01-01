@@ -1,4 +1,4 @@
-import { Shield, Crosshair, Trophy, Zap, User, Database } from 'lucide-react';
+import { Shield, Crosshair, Trophy, Zap, User, Database } from 'lucide-react-native';
 
 export const SYSTEM_CONFIG = {
   version: '2.4.0-RC',

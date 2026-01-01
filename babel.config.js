@@ -1,7 +1,8 @@
 module.exports = function(api) {
+  const isTest = api.env('test');
   api.cache(true);
   return {
     presets: ['babel-preset-expo'],
-    plugins: ["nativewind/babel"],
+    plugins: isTest ? [] : ["nativewind/babel"],
   };
 };
